@@ -10,3 +10,18 @@ Or you can remove repository:
 ```batch
 lpi-repo-del "https://example.com/myOldRepo/"
 ```
+# Install program from file
+To install a program, you will need an [exe installer]() or [cosp file]() of an application. If you have exe file downloaded, execute this:
+```batch
+lpi-pkg-inst "file:///C:/Users/cookie/Downloads/myApp.cosp"
+```
+> It is always better to **install from cosp files or repositories** because if not, it will be wrongly accessed by [base]() or lpi utitly.
+# Install program from network
+To install a program, run `lpi-pkg` and specify package name:
+```batch
+lpi-pkg-inst "myPackage"
+```
+# Uninstall a program installed using cosp file or repository
+```batch
+lpi-pkg-uins "myPackage"
+```
